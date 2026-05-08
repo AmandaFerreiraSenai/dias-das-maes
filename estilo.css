@@ -1,0 +1,277 @@
+/* RESET */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body{
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+    color: white;
+    position: relative;
+
+    /* FUNDO ROSA */
+    background:
+            radial-gradient(circle at top left, #ffb6d9 0%, transparent 25%),
+            radial-gradient(circle at bottom right, #ff8fc7 0%, transparent 25%),
+            linear-gradient(180deg, #ffd6e7, #ffb6d9, #fff0f7);
+
+    min-height: 100vh;
+}
+
+/* CORAÇÕES DE FUNDO */
+body::before{
+    content: "💖 💕 💗 💞 🌸 💘 💓 💝";
+    position: fixed;
+    top: 5%;
+    left: -10%;
+    width: 120%;
+    height: 100%;
+    font-size: 60px;
+    opacity: 0.08;
+    line-height: 120px;
+    transform: rotate(-15deg);
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* BOLINHAS DECORATIVAS */
+body::after{
+    content: "";
+    position: fixed;
+    width: 100%;
+    height: 100%;
+
+    background-image:
+            radial-gradient(#ffffff70 2px, transparent 2px),
+            radial-gradient(#ff69b450 3px, transparent 3px);
+
+    background-size: 80px 80px, 120px 120px;
+    background-position: 0 0, 40px 40px;
+
+    opacity: 0.5;
+    z-index: -2;
+}
+
+/* CORAÇÕES FLUTUANDO */
+.hearts{
+    position: fixed;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    top: 10px;
+    z-index: 1000;
+    pointer-events: none;
+}
+
+.hearts span{
+    font-size: 35px;
+    animation: floating 4s infinite ease-in-out;
+    filter: drop-shadow(0 0 10px #ff69b4);
+}
+
+.hearts span:nth-child(2){
+    animation-delay: 1s;
+}
+
+.hearts span:nth-child(3){
+    animation-delay: 2s;
+}
+
+.hearts span:nth-child(4){
+    animation-delay: 3s;
+}
+
+.hearts span:nth-child(5){
+    animation-delay: 4s;
+}
+
+/* ANIMAÇÃO */
+@keyframes floating{
+
+    0%{
+        transform: translateY(0px) scale(1);
+    }
+
+    50%{
+        transform: translateY(-20px) scale(1.1);
+    }
+
+    100%{
+        transform: translateY(0px) scale(1);
+    }
+}
+
+/* HERO */
+.hero{
+    text-align: center;
+    padding: 90px 20px;
+
+    background:
+            linear-gradient(135deg, #ff4f93, #ff8fc7);
+
+    border-bottom-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+
+    box-shadow: 0 10px 30px rgba(255, 20, 147, 0.4);
+
+    position: relative;
+    overflow: hidden;
+}
+
+/* DECORAÇÃO HERO */
+.hero::before{
+    content: "💕";
+    position: absolute;
+    font-size: 180px;
+    opacity: 0.1;
+    left: -20px;
+    top: 10px;
+}
+
+.hero::after{
+    content: "💖";
+    position: absolute;
+    font-size: 180px;
+    opacity: 0.1;
+    right: -20px;
+    bottom: -20px;
+}
+
+.hero h1{
+    font-size: 70px;
+    margin-bottom: 20px;
+    text-shadow: 0 0 15px rgba(255,255,255,0.5);
+}
+
+.hero p{
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.emoji{
+    font-size: 40px;
+}
+
+/* GALERIA */
+.gallery{
+    padding: 60px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    align-items: center;
+}
+
+/* CARD */
+.card{
+    background: rgba(255,255,255,0.92);
+    backdrop-filter: blur(8px);
+
+    color: #ff2e7a;
+
+    border-radius: 35px;
+
+    padding: 25px;
+
+    width: 90%;
+    max-width: 550px;
+
+    text-align: center;
+
+    border: 4px solid #ffc2dd;
+
+    box-shadow:
+            0 10px 30px rgba(255, 79, 147, 0.35),
+            0 0 20px rgba(255,255,255,0.5);
+
+    transition: 0.4s;
+}
+
+/* HOVER */
+.card:hover{
+    transform: translateY(-10px) scale(1.03);
+}
+
+/* IMAGEM */
+.card img{
+    width: 100%;
+    border-radius: 25px;
+    margin-bottom: 20px;
+    border: 5px solid #ff9ecf;
+}
+
+/* DESTAQUE */
+.destaque{
+    max-width: 750px;
+}
+
+.destaque h2{
+    font-size: 35px;
+}
+
+/* CARDS DUPLOS */
+.cards-duplos{
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* FINAL */
+.final{
+    background:
+            linear-gradient(180deg, #fff0f7, #ffd6e7);
+}
+
+.final h2{
+    margin-bottom: 20px;
+    font-size: 38px;
+}
+
+.final p{
+    margin-top: 20px;
+    font-size: 22px;
+}
+
+/* FOOTER */
+footer{
+    background:
+            linear-gradient(90deg, #ff4f93, #ff7ab8);
+
+    text-align: center;
+
+    padding: 30px;
+
+    font-size: 22px;
+
+    margin-top: 50px;
+
+    box-shadow: 0 -5px 20px rgba(255,20,147,0.3);
+}
+
+/* RESPONSIVO */
+@media(max-width: 768px){
+
+    .hero h1{
+        font-size: 42px;
+    }
+
+    .hero p{
+        font-size: 18px;
+    }
+
+    .card{
+        width: 100%;
+    }
+
+    .final h2{
+        font-size: 28px;
+    }
+
+    .emoji{
+        font-size: 30px;
+    }
+
+}
